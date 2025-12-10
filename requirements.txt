@@ -1,4 +1,6 @@
 Django>=5.0,<6.0
+channels>=4.0.0
+daphne>=4.0.0
+skyfield>=1.46
 requests>=2.31.0
-skyfield>=1.47
 
